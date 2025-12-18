@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faisal Haleem | Full Stack Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body {
+      background: radial-gradient(circle at top left, #1b1f3b, #0a0d1a);
+      color: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    header {
+      padding: 25px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { font-size: 24px; }
+    nav a {
+      color: #ccc;
+      margin-left: 25px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover { color: #7cf6ff; }
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px;
+      min-height: 90vh;
+    }
+    .hero-text { max-width: 55%; }
+    .hero-text h2 { font-size: 48px; font-weight: 700; }
+    .hero-text h3 { font-size: 26px; color: #7cf6ff; margin: 10px 0; }
+    .hero-text p { color: #bbb; margin: 20px 0 30px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background: linear-gradient(135deg, #7cf6ff, #9b5cff);
+      color: #000;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+    }
+    .profile-pic {
+      width: 320px;
+      height: 320px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #7cf6ff, #9b5cff);
+      padding: 6px;
+    }
+    .profile-pic img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    section { padding: 80px; position: relative; z-index: 1; }
+    section h2 {
+      font-size: 36px;
+      margin-bottom: 30px;
+      color: #7cf6ff;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #11162b;
+      padding: 25px;
+      border-radius: 15px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #777;
+      background: #050713;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Contact section styling */
+    #contact h3 { margin-bottom: 15px; color: #7cf6ff; }
+    #contact .social-icons a {
+      color: #7cf6ff;
+      font-size: 20px;
+      margin-right: 10px;
+      transition: transform 0.2s;
+    }
+    #contact .social-icons a:hover { transform: scale(1.2); }
+
+    /* Stars background */
+    canvas#stars {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+
+<header>
+  <h1>Portfolio.</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h2>Hi, I'm Faisal Haleem</h2>
+    <h3>Full Stack Developer</h3>
+    <p>Full Stack Developer with hands-on experience in Java, Spring Boot, React, Node.js, and MongoDB. Experienced in building scalable applications, managing live WordPress sites, and delivering clean, reliable code.</p>
+    <a class="btn" href="#contact">Hire Me</a>
+  </div>
+  <div class="profile-pic">
+    <img src="profile.jpg" alt="Faisal Haleem" />
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div style="display:flex;gap:40px;align-items:center;flex-wrap:wrap;">
+    <img src="profile.jpg" alt="Faisal Haleem" style="width:220px;height:220px;border-radius:50%;object-fit:cover;border:4px solid #7cf6ff;" />
+    <p style="max-width:700px;">Full Stack Developer with hands-on experience building end-to-end web applications using Java, JavaScript, Node.js,
+React.js, Spring Boot, and MongoDB. Strong foundation in DSA and MVC architecture, with real-world experience
+managing live WordPress sites and working in fast-paced technical environments. Focused on writing clean, reliable
+code and contributing to scalable, user-centric products.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card">Java <br><progress value="100" max="100" style="width:100%"></progress> 100%</div>
+    <div class="card">JavaScript <br><progress value="90" max="100" style="width:100%"></progress> 90%</div>
+    <div class="card">Spring Boot <br><progress value="85" max="100" style="width:100%"></progress> 85%</div>
+    <div class="card">React <br><progress value="85" max="100" style="width:100%"></progress> 85%</div>
+    <div class="card">Node.js / Express <br><progress value="80" max="100" style="width:100%"></progress> 80%</div>
+    <div class="card">HTML & CSS <br><progress value="95" max="100" style="width:100%"></progress> 95%</div>
+    <div class="card">WordPress Developer <br><progress value="98" max="100" style="width:100%"></progress> 98%</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Registration Form Application</h3>
+      <p>React, Node.js, Express-based application with validation and real-time error handling.</p>
+    </div>
+    <div class="card">
+      <h3>Dynamic Blog Website</h3>
+      <p>Full-stack blog system using Node.js, Express, MongoDB with complete CRUD functionality.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Updated Contact Section -->
+<section id="contact">
+  <div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;">
+    <!-- RIGHT: Send Message Form -->
+    <div style="flex:1;min-width:280px;">
+      <h3>Send Me a Message</h3>
+      <form style="display:grid;gap:10px;font-size:14px;">
+        <input type="text" placeholder="Full Name" required style="padding:10px;border-radius:6px;border:none;width:100%;" />
+        <input type="email" placeholder="Email Address" required style="padding:10px;border-radius:6px;border:none;width:100%;" />
+        <input type="text" placeholder="Subject" required style="padding:10px;border-radius:6px;border:none;width:100%;" />
+        <textarea rows="4" placeholder="Message" required style="padding:10px;border-radius:6px;border:none;width:100%;"></textarea>
+        <button type="submit" class="btn" style="padding:10px 20px;font-size:14px;">Send Message</button>
+      </form>
+    </div>
+
+    <!-- LEFT: Contact Info -->
+    <div style="flex:1;min-width:250px;">
+      <h3>Contact</h3>
+      <p style="font-size:14px;"><i class="fas fa-envelope"></i> faisalhaleemsidz@gmail.com</p>
+      <p style="font-size:14px;"><i class="fas fa-phone"></i> +971 52 202 0265</p>
+      <p style="font-size:14px;"><i class="fas fa-map-marker-alt"></i> Dubai, UAE</p>
+      <div class="social-icons" style="margin-top:15px;">
+        <a href="https://www.linkedin.com/in/faisalhaleem/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/faisalhaleem" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/faisalhaleem/" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Faisal Haleem. All Rights Reserved.
+</footer>
+
+<script>
+  // Stars background with cursor trail
+  const canvas = document.getElementById('stars');
+  const ctx = canvas.getContext('2d');
+  let stars = [];
+  let width = canvas.width = window.innerWidth;
+  let height = canvas.height = window.innerHeight;
+
+  function random(min,max){ return Math.random()*(max-min)+min; }
+  
+  function createStars(){
+    stars = [];
+    for(let i=0;i<200;i++){
+      stars.push({x:random(0,width),y:random(0,height),r:random(0.5,1.5),d:random(0.1,0.5)});
+    }
+  }
+
+  function drawStars(){
+    ctx.clearRect(0,0,width,height);
+    for(let s of stars){
+      ctx.beginPath();
+      ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+      ctx.fillStyle = `rgba(255,255,255,${s.d})`;
+      ctx.fill();
+    }
+  }
+
+  function animateStars(){
+    for(let s of stars){
+      s.d += 0.01;
+      if(s.d>1){ s.d=0; }
+    }
+    drawStars();
+    requestAnimationFrame(animateStars);
+  }
+
+  canvas.addEventListener('mousemove', (e)=>{
+    stars.push({x:e.clientX, y:e.clientY, r:2, d:1});
+    if(stars.length>300) stars.shift();
+  });
+
+  window.addEventListener('resize', ()=>{
+    width = canvas.width = window.innerWidth;
+    height = canvas.height = window.innerHeight;
+    createStars();
+  });
+
+  createStars();
+  animateStars();
+</script>
+
+</body>
+</html>
